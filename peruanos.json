@@ -1,0 +1,12 @@
+[
+    {
+        "nombre": "Ana",
+        "edad": 25,
+        "pais": "Peru"
+    },
+    {
+        "nombre": "Maria",
+        "edad": 29,
+        "pais": "Peru"
+    }
+]

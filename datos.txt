@@ -1,0 +1,2 @@
+Nombre: "stiph", Edad: "20"
+Nombre: "pedro", Edad: "36"

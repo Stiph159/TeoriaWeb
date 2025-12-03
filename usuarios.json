@@ -1,0 +1,6 @@
+[
+ {"nombre": "Ana", "edad": 25, "pais": "Peru"},
+ {"nombre": "Luis", "edad": 32, "pais": "Argentina"},
+ {"nombre": "Maria", "edad": 29, "pais": "Peru"},
+ {"nombre": "Carlos", "edad": 41, "pais": "Chile"}
+]
